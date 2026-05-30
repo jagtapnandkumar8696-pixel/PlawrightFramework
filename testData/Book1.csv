@@ -1,0 +1,5 @@
+TCName,title,username,password,lastname,company
+Verify title TC01,vtiger CRM - Commercial Open Source CRM,,,,
+Invalid login TC03,,admin,admin123,,
+Valid login TC04,,admin,admin,,
+CreateNewLead TC05,,admin,admin,Nandkumar,Info

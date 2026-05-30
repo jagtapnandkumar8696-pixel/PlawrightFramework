@@ -1,0 +1,27 @@
+{
+  "Invalid login TC03": {
+    "username": "admin",
+    "password": "admin123"
+  },
+
+  "Valid login TC04": {
+    "username": "admin",
+    "password": "admin"
+  },
+  "Verify title TC01": {
+    "title": "vtiger CRM - Commercial Open Source CRM"
+    
+  },
+  "CreateNewLead TC05": {
+    "username": "admin",
+    "password": "admin",
+    "lastname":"Smith" , 
+    "company":"TestLeaf"
+},
+"CreateNewLead TC06": {
+  "username": "admin",
+    "password": "admin",
+    "firstname": "Mary"
+    
+}
+}
