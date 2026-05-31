@@ -92,6 +92,7 @@ await leadrecord.clickLeadbutton();
 await page.waitForTimeout(2000);
 await leadrecord.setFnameSearch(data.firstname);
 await leadrecord.clickLastNameSearch();
+await page.waitForTimeout(2000);
 
 
 
